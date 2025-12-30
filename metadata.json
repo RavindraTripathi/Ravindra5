@@ -1,0 +1,7 @@
+{
+  "name": "InterviewGPT - Resume-Based Interview Coach",
+  "description": "An AI-powered interview preparation tool that generates custom interview questions based on your resume and specific job descriptions using Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
